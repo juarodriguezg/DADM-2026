@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">Empresas</string>
+
+    <!-- Lista -->
+    <string name="title_directory">Directorio de empresas</string>
+    <string name="search_hint">Buscar por nombre</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="add_company">Agregar empresa</string>
+    <string name="empty_list">No hay empresas que coincidan</string>
+    <string name="empty_list_hint">Cambia el filtro o agrega una empresa con +</string>
+    <string name="company_count">%1$d empresa(s)</string>
+
+    <!-- Clasificaciones -->
+    <string name="class_consultoria">Consultoría</string>
+    <string name="class_desarrollo_medida">Desarrollo a la medida</string>
+    <string name="class_fabrica_software">Fábrica de software</string>
+
+    <!-- Formulario -->
+    <string name="title_new_company">Nueva empresa</string>
+    <string name="title_edit_company">Editar empresa</string>
+    <string name="field_name">Nombre de la empresa *</string>
+    <string name="field_url">Página web</string>
+    <string name="field_phone">Teléfono de contacto</string>
+    <string name="field_email">Email de contacto</string>
+    <string name="field_products">Productos y servicios</string>
+    <string name="field_address">Dirección</string>
+    <string name="field_address_hint">Incluye la ciudad, p. ej. Calle 26 # 69-76, Bogotá</string>
+    <string name="field_classification">Clasificación *</string>
+    <string name="save">Guardar</string>
+    <string name="back">Volver</string>
+    <string name="error_name_required">El nombre es obligatorio</string>
+    <string name="error_url_invalid">URL no válida</string>
+    <string name="error_email_invalid">Email no válido</string>
+    <string name="error_classification_required">Elige al menos una clasificación</string>
+    <string name="company_saved">Empresa guardada</string>
+    <string name="company_saved_unlocated">Empresa guardada, pero no se pudo ubicar la dirección en el mapa</string>
+    <string name="saving">Guardando…</string>
+
+    <!-- Eliminar -->
+    <string name="delete">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete_title">¿Eliminar empresa?</string>
+    <string name="delete_message">¿Eliminar «%1$s»? Esta acción no se puede deshacer.</string>
+    <string name="company_deleted">Empresa eliminada</string>
+
+    <!-- Mapa -->
+    <string name="title_map">Mapa</string>
+    <string name="open_map">Abrir mapa</string>
+    <string name="show_on_map">Ver en el mapa</string>
+    <string name="map_search_hint">Buscar una dirección</string>
+    <string name="my_location">Mi ubicación</string>
+    <string name="configure_radius">Configurar radio</string>
+    <string name="radius_title">Radio de búsqueda</string>
+    <string name="radius_value">%1$d km</string>
+    <string name="apply">Aplicar</string>
+    <string name="close">Cerrar</string>
+    <string name="open_company">Ver empresa</string>
+    <string name="company_marker">Empresa</string>
+    <string name="companies_filter">Empresas</string>
+    <string name="map_status">Radio de %1$d km · %2$d lugar(es)</string>
+    <string name="map_status_no_center">Usa tu ubicación o busca una dirección</string>
+    <string name="selection_details">%1$s · a %2$.1f km del centro</string>
+
+    <string name="poi_hospital">Hospitales</string>
+    <string name="poi_tourism">Turismo</string>
+    <string name="poi_pharmacy">Farmacias</string>
+    <string name="poi_restaurant">Restaurantes</string>
+
+    <string name="error_location_permission">Sin permiso de ubicación: busca una dirección para usar el mapa</string>
+    <string name="error_location_unavailable">No se pudo obtener tu ubicación. Revisa que esté activada</string>
+    <string name="error_address_not_found">No se pudo ubicar esa dirección. Revísala o revisa tu conexión</string>
+    <string name="error_poi_search">No se pudieron cargar los lugares. Revisa tu conexión</string>
+</resources>
