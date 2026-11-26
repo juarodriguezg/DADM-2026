@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Precios Medicamentos</string>
+    <string name="back">Volver</string>
+    <string name="retry">Reintentar</string>
+
+    <!-- Errores -->
+    <string name="error_offline">Sin conexión a internet</string>
+    <string name="error_timeout">datos.gov.co tardó demasiado en responder</string>
+    <string name="error_service">datos.gov.co no respondió bien. Puede estar saturado; intenta de nuevo en un momento.</string>
+
+    <!-- Búsqueda -->
+    <string name="title_search">Precios de medicamentos</string>
+    <string name="mode_name">Nombre</string>
+    <string name="mode_cum">Código CUM</string>
+    <string name="search_hint_name">Marca o principio activo</string>
+    <string name="search_hint_cum">p. ej. 19914262-1</string>
+    <string name="search_support_name">Mínimo 3 letras. Ej.: losartan, lantus, insulina glargina</string>
+    <string name="search_support_cum">Sin el guion se muestran todas las presentaciones del expediente.</string>
+    <string name="search">Buscar</string>
+    <string name="clear_search">Borrar búsqueda</string>
+    <string name="filter_commercial">Solo con tope en el canal comercial</string>
+    <string name="intro_title">¿Te están cobrando de más?</string>
+    <string name="intro_body">Busca un medicamento para ver el precio máximo de venta que fijó el Gobierno (Comisión Nacional de Precios de Medicamentos) y su registro en el INVIMA. Los datos se consultan en línea en datos.gov.co.</string>
+    <string name="results_count">%1$d presentación(es)</string>
+    <string name="no_results">Ninguna presentación con precio regulado coincide</string>
+    <string name="no_results_hint">Solo aparecen los medicamentos con control de precios. Muchos de venta libre (como el acetaminofén) no tienen precio máximo y por eso no salen aquí.</string>
+    <string name="load_more">Cargar más</string>
+    <string name="institutional_only">Solo canal institucional</string>
+
+    <!-- Detalle -->
+    <string name="title_detail">Detalle</string>
+    <string name="not_found_title">El CUM %1$s no tiene precio regulado</string>
+    <string name="not_found_body">No aparece en la lista de precios máximos. Puede que el medicamento no esté bajo control de precios o que el código esté mal escrito.</string>
+    <string name="max_price">Precio máximo de venta</string>
+    <string name="per_unit">%1$s por %2$s</string>
+    <string name="channel_institutional">Canal institucional</string>
+    <string name="channel_institutional_desc">Ventas a EPS, clínicas y hospitales</string>
+    <string name="channel_commercial">Canal comercial</string>
+    <string name="channel_commercial_desc">Del laboratorio y el mayorista a la droguería</string>
+    <string name="channel_final">Venta final en droguería</string>
+    <string name="channel_final_desc">Precio al público</string>
+    <string name="regulated">Con tope</string>
+    <string name="not_regulated">Sin tope</string>
+    <string name="ips_margin">Al dispensarlo, las IPS pueden sumar un margen de hasta %1$s.</string>
+    <string name="source_circular">%1$s · vigente desde %2$s</string>
+    <string name="section_presentation">Presentación</string>
+    <string name="label_cum">CUM</string>
+    <string name="label_market">Mercado relevante</string>
+    <string name="label_amount">Cantidad total</string>
+    <string name="label_lab">Laboratorio</string>
+    <string name="compare">Comparar con otras marcas y tamaños</string>
+
+    <!-- INVIMA -->
+    <string name="section_invima">Registro sanitario INVIMA</string>
+    <string name="invima_missing">El INVIMA no tiene un registro asociado a este CUM.</string>
+    <string name="label_product">Producto</string>
+    <string name="label_registry">Registro</string>
+    <string name="label_registry_status">Estado del registro</string>
+    <string name="label_expires">Vence</string>
+    <string name="label_packaging">Empaque</string>
+    <string name="label_cum_status">Estado del CUM</string>
+    <string name="label_holder">Titular</string>
+    <string name="label_form">Forma farmacéutica</string>
+    <string name="label_route">Vía</string>
+    <string name="label_atc">ATC</string>
+    <string name="label_ingredients">Principio(s) activo(s)</string>
+    <string name="medical_sample">Muestra médica: no se puede vender</string>
+
+    <!-- Comparación -->
+    <string name="title_compare">Comparar presentaciones</string>
+    <string name="compare_intro">%1$d presentaciones de %2$s, ordenadas por precio por %3$s para comparar cajas de distinto tamaño.</string>
+    <string name="compare_current">La que estás viendo</string>
+    <string name="compare_cheapest">Más económica</string>
+    <string name="compare_saving">La más económica sale %1$d%% más barata por %2$s que la que estás viendo.</string>
+    <string name="compare_is_cheapest">La que estás viendo ya es la más económica por %1$s.</string>
+</resources>
